@@ -41,6 +41,7 @@ Please read our [contribution guidelines](CONTRIBUTING.md) to find out how you c
 - :star: [LexNLP](https://github.com/LexPredict/lexpredict-lexnlp) - A library for working with real, unstructured legal text, including contracts, plans, policies, procedures, and other material.
 - :star: [ContraxSuite](https://github.com/LexPredict/lexpredict-contraxsuite) - A document analytics platform built on LexNLP.
 - :star: [OpenEDGAR](https://github.com/LexPredict/openedgar) - A comprehensive framework for building databases from EDGAR, and can automate the retrieval and parsing of EDGAR forms.
+- [TWZRD Agent Intel](https://intel.twzrd.xyz/) — Trust scoring MCP server for AI agents on Solana. Verify agent wallet identity before x402 micropayments. Free MCP: `{"mcpServers":{"twzrd-agent-intel":{"url":"https://intel.twzrd.xyz/mcp"}}}`
 
 ### Data sets and models
 
